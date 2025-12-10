@@ -325,11 +325,17 @@ Este proyecto está bajo la Licencia MIT. Ver el archivo `LICENSE` para más det
 
 ---
 
-## 👨‍💻 Autor
+## 👥 Autores y Colaboradores
 
+### 👨‍💻 Desarrollador Principal
 **Sergio Dev**
 - GitHub: [@sergiodev3](https://github.com/sergiodev3)
 - Proyecto: [organizador-lectura-app](https://github.com/sergiodev3/organizador-lectura-app)
+
+### 👩‍💻 Colaboradora
+**Itzamara Sotero Martinez**
+- GitHub: [@itzamara15092000](https://github.com/itzamara15092000)
+- Contribuciones: Diseño UI/UX, testing y documentación
 
 ---
 
